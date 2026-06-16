@@ -1,0 +1,10 @@
+
+
+group("MARQUEE") {
+    deps = [
+        "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+        "../common/iot_wifi:iot_wifi",
+        "SOURCE_MARQUEE:MARQUEE",
+        
+    ]
+}

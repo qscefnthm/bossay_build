@@ -1,0 +1,7 @@
+group("dianzhen_demo1") {
+    deps = [
+        "matrix:matrix",
+        "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+        "../common/iot_wifi:iot_wifi",
+    ]
+} 

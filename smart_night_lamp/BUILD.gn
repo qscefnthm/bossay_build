@@ -1,0 +1,7 @@
+# Copyright (C) 2020 Hisilicon (Shanghai) Technologies Co., Ltd. All rights reserved.
+
+group("smart_night_lamp") {
+  deps = [
+    "app:smart_night_lamp"
+  ]
+}

@@ -1,0 +1,8 @@
+group("Paomadeng") 
+{
+    deps = 
+    [
+        "demo_paomadeng:Paomadeng",
+        "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk"
+    ]
+}

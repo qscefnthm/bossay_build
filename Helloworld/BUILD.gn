@@ -1,0 +1,8 @@
+group("Helloworld") {
+    deps = [
+        
+        "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+        "demo_helloworld:bossay_hi3861_l0_Helloworld",
+        
+    ]
+}

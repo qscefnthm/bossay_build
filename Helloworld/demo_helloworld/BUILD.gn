@@ -1,0 +1,14 @@
+static_library("bossay_hi3861_l0_Helloworld") {
+    sources = [
+        "Helloworld.c",
+    ]
+
+    include_dirs = [
+        "../../common/inc",   
+    ]
+
+    deps = [    
+         "../../common/iot_wifi:iot_wifi",
+    ]
+    
+}

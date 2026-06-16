@@ -1,0 +1,58 @@
+{
+    "product_name": "ALL_FLASH",
+    "ohos_version": "OpenHarmony 3.0",
+    "device_company": "bossay",
+    "board": "hi3861_l0",
+    "kernel_type": "liteos_m",
+    "kernel_version": "",
+    "subsystems": [
+        {
+            "subsystem": "iot_hardware",
+            "components": [
+                { "component": "iot_controller", "features": [] }
+            ]
+        },
+        {
+            "subsystem": "distributed_schedule",
+            "components": [
+                { "component": "samgr_lite", "features": [] }
+            ]
+        },
+        {
+            "subsystem": "security",
+            "components": [
+                { "component": "hichainsdk", "features": [] },
+                { "component": "deviceauth_lite", "features": [] },
+                {
+                    "component": "huks",
+                    "features": [
+                        "huks_config_file=\"hks_config_lite.h\"",
+                        "huks_mbedtls_path=\"//device/bossay/hi3861_l0/sdk_liteos/third_party/mbedtls/include/\""
+                    ]
+                }
+            ]
+        },
+        {
+            "subsystem": "startup",
+            "components": [
+                { "component": "bootstrap_lite", "features": [] },
+                {
+                    "component": "syspara_lite",
+                    "features": [
+                        "enable_ohos_startup_syspara_lite_use_thirdparty_mbedtls=false"
+                    ]
+                }
+            ]
+        },
+        {
+            "subsystem": "utils",
+            "components": [
+                { "component": "file", "features": [] },
+                { "component": "kv_store", "features": [] },
+                { "component": "os_dump", "features": [] }
+            ]
+        }
+    ],
+    "third_party_dir": "//device/bossay/hi3861_l0/sdk_liteos/third_party",
+    "product_adapter_dir": "//vendor/bossay/hi3861_l0/hals"
+}

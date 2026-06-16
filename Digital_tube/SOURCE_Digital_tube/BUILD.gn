@@ -1,0 +1,17 @@
+static_library("tube")  {
+    sources = [
+        "main_entry.c",
+        "iic_my.c",
+        "tm1637.c",
+    ]
+    include_dirs = [
+        "//utils/native/lite/include",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+        "//device/bossay/hi3861_l0/iot_hardware_hals/include",
+        "//device/bossay/hi3861_l0/sdk_liteos/include",
+
+    ]
+}
+
+
+

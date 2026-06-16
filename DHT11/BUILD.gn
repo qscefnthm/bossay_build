@@ -1,0 +1,4 @@
+group("DHT11") {
+    deps = ["./demo_DHT11:bossay_hi3861_l0_demo_DHT11",
+            "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk"]
+}

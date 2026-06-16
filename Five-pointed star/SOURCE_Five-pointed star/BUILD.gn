@@ -1,0 +1,8 @@
+static_library("MARQUEE")
+{
+    sources =["MARQUEE.c",]
+include_dirs =[
+"//base/iot_hardware/peripheral/interfaces/kits",
+"../../common/inc",
+]
+}

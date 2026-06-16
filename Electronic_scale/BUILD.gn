@@ -1,0 +1,8 @@
+group("Electronic_scale")
+ {
+    deps = [
+           "SOURCE_Electronic_scale:scale",
+           "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+           "../common/iot_wifi:iot_wifi",
+          ]
+ } 

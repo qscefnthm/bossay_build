@@ -1,0 +1,7 @@
+group("DCMOTOR_REV") {
+    deps = [
+        "SOURCE_DCMOTOR_REV:DCMOTOR_REV",
+        "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+        "../common/iot_wifi:iot_wifi",
+    ]
+}

@@ -1,0 +1,8 @@
+group("Digital_tube") 
+ {
+    deps = [
+           "SOURCE_Digital_tube:tube",
+           "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk",
+           "../common/iot_wifi:iot_wifi",
+          ]
+ } 

@@ -1,0 +1,4 @@
+group("LEDPWM") {
+    deps = ["demo_LEDPWM:bossay_hi3861_l0_LEDPWM",
+            "//device/bossay/hi3861_l0/sdk_liteos:wifiiot_sdk"]
+}
